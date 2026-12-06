@@ -9,8 +9,8 @@ text of 1 to 180 characters, not only whitespace.
 import os
 
 ROAST = (
-    "My Wi-Fi has full bars and zero internet \u2014 the only thing in my house "
-    "that looks me in the eye and lies with total confidence."
+    "My Wi-Fi shows full bars and loads nothing \u2014 the only relationship "
+    "where I get ghosted and gaslit by a plastic box."
 )
 
 
